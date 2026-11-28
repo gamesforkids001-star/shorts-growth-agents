@@ -1294,5 +1294,23 @@
       "facebook": "posted id=1167933349081611",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1Np6Bh1-rcaZL_7Ap28-9F\"}}"
     }
+  },
+  {
+    "date": "2026-11-28",
+    "slot": 2,
+    "tool": "text-cleaner",
+    "demo": "extra-spaces",
+    "topic": "Text Cleaner basic walkthrough",
+    "format": "before_after",
+    "hook": "question",
+    "cta": "You can open it on {site}. Check my profile for the link.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Cleaning extra spaces from pasted text",
+    "title": "Removing extra spaces from pasted text in Text Cleaner",
+    "results": {
+      "youtube": "posted id=Z7XVCH6fDXs",
+      "facebook": "posted id=2699436093809780",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQI2YZg1aCUKbpxcvymQcYk\"}}"
+    }
   }
 ]
