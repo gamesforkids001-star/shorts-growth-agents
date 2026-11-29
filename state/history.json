@@ -1348,5 +1348,23 @@
       "facebook": "posted id=30125637100363688",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ar5XGNlZWXJ-QAxKx_UexCM\"}}"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "slot": 4,
+    "tool": "unit-converter",
+    "demo": "temperature-tab",
+    "topic": "Unit Converter basic walkthrough",
+    "format": "mini_story",
+    "hook": "imagine",
+    "cta": "Free on {site}. Tap the link in my profile to try it.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Switching to temperature with the Unit",
+    "title": "Converting temperature using Unit Converter",
+    "results": {
+      "youtube": "posted id=-ZS6QCiqq7Q",
+      "facebook": "posted id=1142825895337484",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AllEXY_XMeqyChw5KQduLbK\"}}"
+    }
   }
 ]
