@@ -1384,5 +1384,23 @@
       "facebook": "posted id=1849788612887825",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgxHSqROLV2qpiqeTXb2r9h\"}}"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "slot": 0,
+    "tool": "random-number-generator",
+    "demo": "one-number",
+    "topic": "Random Number Generator basic walkthrough",
+    "format": "quick_tip",
+    "hook": "quick_one",
+    "cta": "It is free to use on {site}. The link is in my profile.",
+    "voice": "en-GB-RyanNeural",
+    "opener": "Picking one random number in a",
+    "title": "Picking a random number between one and fifty walkthrough",
+    "results": {
+      "youtube": "posted id=fJWj55ad-VY",
+      "facebook": "posted id=1137049359084929",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABobfRh7DDeQNM6U05xBeBG\"}}"
+    }
   }
 ]
