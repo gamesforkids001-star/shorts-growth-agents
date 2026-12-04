@@ -1474,5 +1474,23 @@
       "facebook": "posted id=2696862847444342",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFGgGYHL-QtGQ1hNBegonuA\"}}"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "slot": 4,
+    "tool": "word-counter",
+    "demo": "social-post",
+    "topic": "Word Counter basic walkthrough",
+    "format": "mini_story",
+    "hook": "problem",
+    "cta": "Find it free on {site}, link in my profile.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Checking a short social media caption",
+    "title": "Word Counter Walkthrough: Checking a Short Social Media Caption",
+    "results": {
+      "youtube": "posted id=QEG21QGljGQ",
+      "facebook": "posted id=1651155722648020",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A6pwIE0dXUxseyVOAEz8ueS\"}}"
+    }
   }
 ]
