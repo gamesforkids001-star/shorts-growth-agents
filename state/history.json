@@ -1510,5 +1510,23 @@
       "facebook": "posted id=1151744677484643",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A--SHRm4OxB0vc0kqM_9X3i\"}}"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "slot": 2,
+    "tool": "image-converter",
+    "demo": "jpg-to-webp",
+    "topic": "Image Converter basic walkthrough",
+    "format": "checklist",
+    "hook": "question",
+    "cta": "Try it free on {site}. Link in my profile.",
+    "voice": "en-IN-NeerjaNeural",
+    "opener": "Converting a JPG to WebP with",
+    "title": "Turning a JPG into WebP with Image Converter",
+    "results": {
+      "youtube": "posted id=8h36LY82kAU",
+      "facebook": "posted id=1765672051642778",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9qkDQBN8_n-5bXsXFTPomv\"}}"
+    }
   }
 ]
