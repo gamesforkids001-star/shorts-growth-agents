@@ -1690,5 +1690,23 @@
       "facebook": "posted id=1886585586021517",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAq6Nd1zKE3tMg3zc2PfKOD\"}}"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "slot": 0,
+    "tool": "json-formatter",
+    "demo": "minify-sample",
+    "topic": "JSON Formatter minifying sample JSON",
+    "format": "myth_vs_fact",
+    "hook": "question",
+    "cta": "It is free to use on {site}. The link is in my profile.",
+    "voice": "en-US-DavisNeural",
+    "opener": "Can messy brackets confuse your script",
+    "title": "Minifying Sample JSON Using the Formatter Tool",
+    "results": {
+      "youtube": "posted id=9BQwPDPwfjo",
+      "facebook": "posted id=1789496392153410",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ADzSU2_qF9kh-aAi4Gi8WdY\"}}"
+    }
   }
 ]
