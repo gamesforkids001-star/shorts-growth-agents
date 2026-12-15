@@ -1798,5 +1798,23 @@
       "facebook": "posted id=1416062053749464",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AM977N4PmOj3rMgWtAyedq8\"}}"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 0,
+    "tool": "bmi-calculator",
+    "demo": "metric-check",
+    "topic": "BMI Calculator metric units walkthrough",
+    "format": "quick_tip",
+    "hook": "question",
+    "cta": "Find it free on {site}, link in my profile.",
+    "voice": "en-GB-SoniaNeural",
+    "opener": "Do you need to check your",
+    "title": "Calculating Body Mass Index With Metric Units",
+    "results": {
+      "youtube": "posted id=9yh2Rzsifv0",
+      "facebook": "posted id=1543146711055886",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AocPtwUjDdmOVt-qF-qtDEU\"}}"
+    }
   }
 ]
