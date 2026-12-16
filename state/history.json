@@ -1834,5 +1834,23 @@
       "facebook": "posted id=1192788659956517",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALu5zJ4zn4tfFqkVkUWkzn3\"}}"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 2,
+    "tool": "split-pdf",
+    "demo": "first-page",
+    "topic": "Split PDF pull out page walkthrough",
+    "format": "checklist",
+    "hook": "quick_one",
+    "cta": "Try it free on {site}. Link in my profile.",
+    "voice": "en-US-AriaNeural",
+    "opener": "Handling large document files requires isolating",
+    "title": "Isolating a single page from a document using Split PDF",
+    "results": {
+      "youtube": "posted id=rTYO8E2Fpk0",
+      "facebook": "posted id=1481843476726417",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaL_qKBjRzuyNu0pZaVvySq\"}}"
+    }
   }
 ]
