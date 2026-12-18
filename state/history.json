@@ -1924,5 +1924,23 @@
       "facebook": "posted id=4541190762859102",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgB-7C2ObzkXFJUtzog0Qw5\"}}"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 2,
+    "tool": "jpg-to-pdf",
+    "demo": "original-size",
+    "topic": "JPG to PDF basic walkthrough",
+    "format": "when_to_use",
+    "hook": "imagine",
+    "cta": "Find it free on {site}, link in my profile.",
+    "voice": "en-AU-NatashaNeural",
+    "opener": "Making a PDF at the image's",
+    "title": "Preserving original image dimensions with JPG to PDF",
+    "results": {
+      "youtube": "posted id=76PJSUGWJQM",
+      "facebook": "posted id=4650952891860613",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"As5y2QMYHxiMx60S9alYnl9\"}}"
+    }
   }
 ]
