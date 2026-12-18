@@ -1906,5 +1906,23 @@
       "facebook": "posted id=30645265518497231",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AnKJEb4yyKNks60D-XI_jqI\"}}"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 0,
+    "tool": "image-crop",
+    "demo": "wide-crop",
+    "topic": "Image Cropper 16:9 walkthrough",
+    "format": "quick_tip",
+    "hook": "stop",
+    "cta": "You can open it on {site}. Check my profile for the link.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Adjusting a picture frame manually can",
+    "title": "Cropping a photo to a wide 16:9 shape",
+    "results": {
+      "youtube": "posted id=TEA_Sww35oE",
+      "facebook": "posted id=4541190762859102",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgB-7C2ObzkXFJUtzog0Qw5\"}}"
+    }
   }
 ]
