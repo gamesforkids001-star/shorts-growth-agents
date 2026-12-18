@@ -1942,5 +1942,23 @@
       "facebook": "posted id=4650952891860613",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"As5y2QMYHxiMx60S9alYnl9\"}}"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 3,
+    "tool": "age-calculator",
+    "demo": "another-date",
+    "topic": "Age Calculator basic walkthrough",
+    "format": "mini_story",
+    "hook": "fact",
+    "cta": "Try it free on {site}. Link in my profile.",
+    "voice": "en-GB-RyanNeural",
+    "opener": "Trying a different birth date with",
+    "title": "Testing a birth date input on the Age Calculator",
+    "results": {
+      "youtube": "posted id=Dl-wY95wM10",
+      "facebook": "posted id=28807446078928962",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARgFECDVU_wom3-f5659LH5\"}}"
+    }
   }
 ]
