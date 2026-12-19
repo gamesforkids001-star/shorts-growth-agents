@@ -1996,5 +1996,23 @@
       "facebook": "posted id=1170375415643231",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"An2ojNWyQu1myN-OMnidJrW\"}}"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 3,
+    "tool": "image-compressor",
+    "demo": "lower-quality",
+    "topic": "Image Compressor basic walkthrough",
+    "format": "checklist",
+    "hook": "stop",
+    "cta": "You can open it on {site}. Check my profile for the link.",
+    "voice": "en-GB-RyanNeural",
+    "opener": "Are you wondering how to handle",
+    "title": "Compressing a picture file using Image Compressor",
+    "results": {
+      "youtube": "posted id=CcNQsgC3FrI",
+      "facebook": "posted id=1944093197033184",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AqLooU5tXocUHH4o7I6Jg8v\"}}"
+    }
   }
 ]
