@@ -1978,5 +1978,23 @@
       "facebook": "posted id=1839854793926072",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A7ZXL5kTMjzXAni9UysKKqX\"}}"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 2,
+    "tool": "password-generator",
+    "demo": "generate-and-meter",
+    "topic": "Password Generator basic walkthrough",
+    "format": "three_steps",
+    "hook": "quick_one",
+    "cta": "Give it a try on {site}. My profile has the link.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Generating a password and reading the",
+    "title": "Viewing strength meter results in Password Generator",
+    "results": {
+      "youtube": "posted id=mOOA7_rgS9Y",
+      "facebook": "posted id=1170375415643231",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"An2ojNWyQu1myN-OMnidJrW\"}}"
+    }
   }
 ]
