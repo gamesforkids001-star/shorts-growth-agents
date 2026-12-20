@@ -2050,5 +2050,23 @@
       "facebook": "posted id=1841744630401850",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Acuby4uaBYfb1M5al3qSPOr\"}}"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 2,
+    "tool": "bmi-calculator",
+    "demo": "imperial-check",
+    "topic": "BMI Calculator imperial units walkthrough",
+    "format": "mistake_to_avoid",
+    "hook": "if_you",
+    "cta": "Find it free on {site}, link in my profile.",
+    "voice": "en-AU-NatashaNeural",
+    "opener": "If you ever struggle with measuring",
+    "title": "Calculating Body Mass Index in Imperial Units",
+    "results": {
+      "youtube": "posted id=h5BoV77JOCU",
+      "facebook": "posted id=1218411504187551",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Az7C8HaX70WUkNX36kUnJ-s\"}}"
+    }
   }
 ]
