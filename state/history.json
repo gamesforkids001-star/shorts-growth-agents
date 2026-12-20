@@ -2032,5 +2032,23 @@
       "facebook": "posted id=2294598324429324",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AahTDTcqRFHBMg-ZcTSSXCq\"}}"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 0,
+    "tool": "remove-duplicate-lines",
+    "demo": "fruit-list",
+    "topic": "Remove Duplicate Lines basic walkthrough",
+    "format": "question",
+    "hook": "fact",
+    "cta": "Try it free on {site}. Link in my profile.",
+    "voice": "en-US-DavisNeural",
+    "opener": "Got repeated lines in your text?",
+    "title": "Clearing Out Duplicate Lines in Text",
+    "results": {
+      "youtube": "posted id=fQDaJ2S86-g",
+      "facebook": "posted id=1841744630401850",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Acuby4uaBYfb1M5al3qSPOr\"}}"
+    }
   }
 ]
