@@ -2068,5 +2068,23 @@
       "facebook": "posted id=1218411504187551",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Az7C8HaX70WUkNX36kUnJ-s\"}}"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 3,
+    "tool": "rotate-pdf",
+    "demo": "rotate-180",
+    "topic": "Rotate PDF basic walkthrough",
+    "format": "quick_tip",
+    "hook": "stop",
+    "cta": "Free on {site}. Tap the link in my profile to try it.",
+    "voice": "en-US-AriaNeural",
+    "opener": "Turning a PDF upside down by",
+    "title": "Flipping an upside down PDF document",
+    "results": {
+      "youtube": "posted id=Wm-ajbqr1sA",
+      "facebook": "posted id=1573019088180996",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AfZhhEfNzMSfZ0lR_ejs6_N\"}}"
+    }
   }
 ]
