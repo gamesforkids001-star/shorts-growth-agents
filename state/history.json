@@ -2122,5 +2122,23 @@
       "facebook": "posted id=2261397841416798",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AKy5FbUt-X4qrOILrIFMXIu\"}}"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "slot": 2,
+    "tool": "jpg-to-pdf",
+    "demo": "two-images",
+    "topic": "JPG to PDF basic walkthrough",
+    "format": "question",
+    "hook": "quick_one",
+    "cta": "It is free to use on {site}. The link is in my profile.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Putting two images into one PDF",
+    "title": "Combining two images into a single PDF document",
+    "results": {
+      "youtube": "posted id=8LeirwDHxoQ",
+      "facebook": "posted id=1650571670140697",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AEpMpR92rKgsdpRrmt3oY2j\"}}"
+    }
   }
 ]
