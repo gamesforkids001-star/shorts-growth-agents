@@ -2212,5 +2212,23 @@
       "facebook": "posted id=951543071378159",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFNHgOTod7RCo0m6HknilPU\"}}"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "slot": 2,
+    "tool": "age-calculator",
+    "demo": "exact-age",
+    "topic": "Age Calculator basic walkthrough",
+    "format": "checklist",
+    "hook": "stop",
+    "cta": "Find it free on {site}, link in my profile.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Finding an exact age from a",
+    "title": "Finding exact age with Age Calculator",
+    "results": {
+      "youtube": "posted id=g1HYEhDTwf8",
+      "facebook": "posted id=1721353212962147",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1kAOlNa1nbObxHA_j0i4Zz\"}}"
+    }
   }
 ]
