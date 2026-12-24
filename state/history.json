@@ -2266,5 +2266,23 @@
       "facebook": "posted id=1475409927908081",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AnaPDbD2C-9hhlr8KPoZjJD\"}}"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 2,
+    "tool": "unit-converter",
+    "demo": "length-live",
+    "topic": "Unit Converter basic walkthrough",
+    "format": "quick_tip",
+    "hook": "question",
+    "cta": "Free on {site}. Tap the link in my profile to try it.",
+    "voice": "en-GB-RyanNeural",
+    "opener": "Converting a length value with the",
+    "title": "Converting a length value with Unit Converter",
+    "results": {
+      "youtube": "posted id=evPXmP-1FN4",
+      "facebook": "posted id=2708455242940551",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A46PM9__QKptznM-twLghix\"}}"
+    }
   }
 ]
