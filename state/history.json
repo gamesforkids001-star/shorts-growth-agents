@@ -2248,5 +2248,23 @@
       "facebook": "posted id=40757340967242789",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUGfrptZLK7koNSD4EpW8bA\"}}"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 0,
+    "tool": "word-counter",
+    "demo": "essay-check",
+    "topic": "Word Counter essay length walkthrough",
+    "format": "before_after",
+    "hook": "problem",
+    "cta": "You can open it on {site}. Check my profile for the link.",
+    "voice": "en-US-DavisNeural",
+    "opener": "Are you unsure if your written",
+    "title": "Checking Essay Length With Word Counter",
+    "results": {
+      "youtube": "posted id=m951jILUJ3Q",
+      "facebook": "posted id=1475409927908081",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AnaPDbD2C-9hhlr8KPoZjJD\"}}"
+    }
   }
 ]
