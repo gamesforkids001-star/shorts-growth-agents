@@ -2338,5 +2338,23 @@
       "facebook": "posted id=1531777968802360",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdTg6-bs6djMgSCIDrTzjCY\"}}"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "slot": 3,
+    "tool": "sort-text-lines",
+    "demo": "by-length",
+    "topic": "Text Sorter sorting by length walkthrough",
+    "format": "mistake_to_avoid",
+    "hook": "quick_one",
+    "cta": "Free on {site}. Tap the link in my profile to try it.",
+    "voice": "en-IN-NeerjaNeural",
+    "opener": "Arranging mixed sentences by line length",
+    "title": "Ordering text lines by length with Text Sorter",
+    "results": {
+      "youtube": "posted id=pSutTuIxE5o",
+      "facebook": "posted id=1197589309437601",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdnHEZXOmUqrPZK0EIKyYsS\"}}"
+    }
   }
 ]
