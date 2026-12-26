@@ -2374,5 +2374,23 @@
       "facebook": "posted id=1054367103623245",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFI4HAQb38hD1l00l_hK-0f\"}}"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 2,
+    "tool": "password-generator",
+    "demo": "longer-password",
+    "topic": "Password Generator basic walkthrough",
+    "format": "checklist",
+    "hook": "stop",
+    "cta": "Try it free on {site}. Link in my profile.",
+    "voice": "en-GB-SoniaNeural",
+    "opener": "Making the password longer with the",
+    "title": "Setting password length to 24 with Password Generator",
+    "results": {
+      "youtube": "posted id=fHGUjSUdEZw",
+      "facebook": "posted id=1714429770347096",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"At2ghdaheKAQsLF6c-XrsQb\"}}"
+    }
   }
 ]
