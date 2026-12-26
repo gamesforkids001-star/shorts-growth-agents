@@ -2356,5 +2356,23 @@
       "facebook": "posted id=1197589309437601",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdnHEZXOmUqrPZK0EIKyYsS\"}}"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 0,
+    "tool": "image-resizer",
+    "demo": "resize-webp",
+    "topic": "Image Resizer basic walkthrough",
+    "format": "quick_tip",
+    "hook": "fact",
+    "cta": "You can open it on {site}. Check my profile for the link.",
+    "voice": "en-AU-NatashaNeural",
+    "opener": "Resizing and saving as WebP with",
+    "title": "Resize an image and save as WebP",
+    "results": {
+      "youtube": "posted id=B9yDvfM_X-k",
+      "facebook": "posted id=1054367103623245",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFI4HAQb38hD1l00l_hK-0f\"}}"
+    }
   }
 ]
