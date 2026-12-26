@@ -2410,5 +2410,23 @@
       "facebook": "posted id=1195727492907764",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Agq1W9jPgt_a8FlfEgjC-Gr\"}}"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 4,
+    "tool": "remove-duplicate-lines",
+    "demo": "ignore-case",
+    "topic": "Remove Duplicate Lines case-insensitive matching walkthrough",
+    "format": "mini_story",
+    "hook": "question",
+    "cta": "Free on {site}. Tap the link in my profile to try it.",
+    "voice": "en-US-AriaNeural",
+    "opener": "Have you ever needed to clean",
+    "title": "Remove Duplicate Lines with Case-Insensitive Matching",
+    "results": {
+      "youtube": "posted id=-EbAh59gAK4",
+      "facebook": "posted id=1647415046639280",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ac58eB9-qBq8ups1iAAHUc_\"}}"
+    }
   }
 ]
