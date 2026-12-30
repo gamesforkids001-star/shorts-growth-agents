@@ -2590,5 +2590,23 @@
       "facebook": "posted id=1653658616070484",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ACEDnm-qu8itUsN18z020lu\"}}"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "slot": 2,
+    "tool": "text-cleaner",
+    "demo": "strip-html",
+    "topic": "Text Cleaner basic walkthrough",
+    "format": "three_steps",
+    "hook": "fact",
+    "cta": "Give it a try on {site}. My profile has the link.",
+    "voice": "en-US-DavisNeural",
+    "opener": "Removing HTML tags from text with",
+    "title": "Stripping HTML tags with Text Cleaner walkthrough",
+    "results": {
+      "youtube": "posted id=Bfva-2ZuWiU",
+      "facebook": "posted id=1037958312724479",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ako0-LedakgnObdJ79dXiQA\"}}"
+    }
   }
 ]
