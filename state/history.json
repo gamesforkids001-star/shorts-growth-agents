@@ -2608,5 +2608,23 @@
       "facebook": "posted id=1037958312724479",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ako0-LedakgnObdJ79dXiQA\"}}"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "slot": 3,
+    "tool": "random-number-generator",
+    "demo": "unique-numbers",
+    "topic": "Random Number Generator unique values walkthrough",
+    "format": "when_to_use",
+    "hook": "problem",
+    "cta": "Find it free on {site}, link in my profile.",
+    "voice": "en-US-GuyNeural",
+    "opener": "Deciding who goes first in a",
+    "title": "Picking several unique numbers in a range",
+    "results": {
+      "youtube": "posted id=YoopGFcq4aI",
+      "facebook": "posted id=1577634664195134",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQjEcgvpE0NRQOk_cRf_4l4\"}}"
+    }
   }
 ]
