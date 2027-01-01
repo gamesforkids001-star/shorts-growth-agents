@@ -2680,5 +2680,23 @@
       "facebook": "posted id=1708309407655687",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AsKWA4Czuse2I3u_YwskbCA\"}}"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 1,
+    "tool": "bmi-calculator",
+    "demo": "metric-check",
+    "topic": "BMI Calculator metric units walkthrough",
+    "format": "question",
+    "hook": "quick_one",
+    "cta": "Give it a try on {site}. My profile has the link.",
+    "voice": "en-US-GuyNeural",
+    "opener": "Small tip: Want to check your",
+    "title": "Metric BMI Calculator Walkthrough",
+    "results": {
+      "youtube": "posted id=_m9UhRNmOJs",
+      "facebook": "posted id=1838431197383142",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AVpCNxmyxoHm2NMlxbBuGU_\"}}"
+    }
   }
 ]
