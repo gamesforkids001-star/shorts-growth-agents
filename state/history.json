@@ -2734,5 +2734,23 @@
       "facebook": "posted id=1181512461275444",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXzn9nyCBEKo8nWfJNE-mvS\"}}"
     }
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 1,
+    "tool": "qr-code-generator",
+    "demo": "text-to-qr",
+    "topic": "QR Code Generator text walkthrough",
+    "format": "before_after",
+    "hook": "fact",
+    "cta": "You can open it on {site}. Check my profile for the link.",
+    "voice": "en-US-GuyNeural",
+    "opener": "Sharing a text note used to",
+    "title": "Generating a QR Code From Typed Text",
+    "results": {
+      "youtube": "posted id=JRbkghDRYfY",
+      "facebook": "posted id=1530765889025939",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A8Q9Wl-bw2MoklLom7r900E\"}}"
+    }
   }
 ]
