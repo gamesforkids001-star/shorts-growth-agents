@@ -2716,5 +2716,23 @@
       "facebook": "posted id=1220753017003640",
       "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AKTMc0ttw4t8i7GAk_Xv2BS\"}}"
     }
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 0,
+    "tool": "merge-pdf",
+    "demo": "merge-two",
+    "topic": "Merge PDF basic walkthrough",
+    "format": "three_steps",
+    "hook": "problem",
+    "cta": "Free on {site}. Tap the link in my profile to try it.",
+    "voice": "en-US-JennyNeural",
+    "opener": "Joining two PDFs into one with",
+    "title": "Combining Two PDFs Into One Document",
+    "results": {
+      "youtube": "posted id=MR3duLTCZa8",
+      "facebook": "posted id=1181512461275444",
+      "instagram": "FAILED: Instagram container: HTTP 400 {\"error\":{\"message\":\"Error validating access token: Session key is malformed because of invalid user id.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXzn9nyCBEKo8nWfJNE-mvS\"}}"
+    }
   }
 ]
